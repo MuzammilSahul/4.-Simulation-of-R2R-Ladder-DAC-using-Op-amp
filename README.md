@@ -16,10 +16,12 @@ To Simulate R2R-Ladder DAC using Op-amp
  
 
   **CIRCUIT DIAGRAM**
+![Uploading WhatsApp Image 2026-12-30 at 12.27.24.jpeg…]()
 
 
   **Output waveform**
 
+<img width="1600" height="883" alt="WhatsApp Image 2026-12-30 at 12 27 24 (1)" src="https://github.com/user-attachments/assets/600f5d9f-9013-4705-91fb-5ae788cff898" />
 
 
 **RESULT:**
